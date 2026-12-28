@@ -64,8 +64,8 @@ export default function Alpakawanderung() {
         <ul
           className={`${internalStyles.list} ${internalStyles.textBelowHeadline}`}
         >
-          <ListItem>pro AlpakaführerIn 23€</ListItem>
-          <ListItem>pro Begleitperson ohne Alpaka 10€</ListItem>
+          <ListItem>pro AlpakaführerIn 25€</ListItem>
+          <ListItem>pro Begleitperson ohne Alpaka 12€</ListItem>
           <ListItem>Kinder bis 11 Jahre sind frei</ListItem>
           <ListItem>
             Kinder ab 12 Jahren dürfen alleine ein Tier führen
